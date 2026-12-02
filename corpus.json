@@ -1,0 +1,21 @@
+{
+ "corpus": "id/yogyakarta/acts",
+ "path": "indonesia/yogyakarta/acts",
+ "acts": 110,
+ "future_branch": "future",
+ "publisher": "JDIH Daerah Istimewa Yogyakarta (Biro Hukum Sekretariat Daerah DIY)",
+ "name": "Yogyakarta (Indonesia)",
+ "code": "ID-YO",
+ "language": "id",
+ "coverage": "110 acts, 110 dated versions from 2000-11-08 to 2024-10-09; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2000-11-08",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: JDIH Daerah Istimewa Yogyakarta (Biro Hukum Sekretariat Daerah DIY).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
